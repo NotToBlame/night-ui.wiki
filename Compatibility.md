@@ -1,0 +1,8 @@
+## Available Mod Compatibilty
+### Don't see a mod you want? Suggest it in the issues tab
+
+|Mod|1.20|1.19|1.18|
+|-|-|-|-|
+|Coming Soon...|❔|❔|❔|
+|Coming Soon...|❔|❔|❔|
+|Coming Soon...|❔|❔|❔|
